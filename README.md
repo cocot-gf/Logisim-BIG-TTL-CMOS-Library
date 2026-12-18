@@ -3,7 +3,7 @@ This is TTL 7400 series and CMOS 4000/4500 series library for Logisim 2.7.1 and 
 This library was originally designed as a catalog for IC selection, but it also works well in simulations.
 
 ## Latest Verison
-Latest verison is 1.03.
+Latest verison is 1.03a at 19 Dec 2026.
 
 ## Project objectives
 The development was based on Logisim 2.7.1, then extended to the CMOS4000 series and ported to Logisim-evolution.
